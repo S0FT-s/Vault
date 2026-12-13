@@ -19,7 +19,7 @@ The chance of a collision grows as the number of inputs grows.
 * **Impact**: Collisions can be a minor inconvenience or catastrophic
 
 ## Mitigation's
-* **Chaining**: Store multiple values in the same index as a linked list.
+* **Chaining**: Store multiple values in the same indexg as a linked list.
 ````
 index 0: empty
 index 1: [ ("a", 10) -> ("b", 20) ]
