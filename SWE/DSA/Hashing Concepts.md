@@ -11,6 +11,9 @@ hash("apple") -> 7
 **Different inputs should give 2 different keys but sometimes doesn't happens and we have a [[#Collisions]]**
 ---
 # Collisions 
+
+
+
 The chance of a collision grows as the number of inputs grows.
 
 ### key features and concepts
